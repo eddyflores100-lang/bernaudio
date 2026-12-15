@@ -7,6 +7,13 @@ HTML, CSS y JavaScript, con procesamiento de audio local mediante Web Audio.
 - [Simulador de subgraves](subs.html)
 - [Sitio publicado](https://bernaudio.utalabs.tech)
 
+## Qué probar primero
+
+- **Sin micrófono:** abre el [simulador de subgraves](https://bernaudio.utalabs.tech/subs.html). Cambia la separación entre fuentes y compara cómo cambia el mapa relativo y el patrón polar. Es campo libre ideal, no una predicción de tu sala.
+- **Con micrófono:** abre el [analizador](https://bernaudio.utalabs.tech/app.html), permite la entrada y compara el RTA y el espectrograma con la misma fuente sonora. Para SPL absoluto, calibra toda la cadena con una referencia conocida.
+
+Si te sirve para preparar una prueba de sonido, guarda el repositorio con una estrella. Si detectas un problema, [indica navegador, dispositivo y modo de medición](https://github.com/eddyflores100-lang/bernaudio/issues).
+
 ## Herramientas
 
 | Módulo | Uso y límites |
